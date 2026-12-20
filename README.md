@@ -42,3 +42,8 @@ Building open-source tools for Bangladesh commerce, AI agents, and creators — 
 ---
 
 *All repositories © 2026 Abu Samet Ibna Haque, MIT licensed.*
+
+
+## 💛 Support my open-source work
+
+All my public repos stay free under the MIT license. If a tool saved you time, you can fund maintenance, tests, docs, and the next repo on Patreon ($3–$25/month): **[patreon.com/c/abusamet](https://www.patreon.com/c/abusamet)**
